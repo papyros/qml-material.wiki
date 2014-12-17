@@ -6,6 +6,22 @@
 
 * The app can define complex transitions from the tapped view to the new page ([Material Design example](http://www.google.com/design/spec/animation/meaningful-transitions.html#meaningful-transitions-visual-continuity))
 
+* Different toolbar layouts
+
+  * Standard app bar
+
+  * Expanded height
+
+  * Card overlay
+
+  * Floating toolbar
+
+  * Split-column toolbars
+
+  * Transparent toolbars
+
+  * Custom content
+
 ### Relevant Android docs
 
 * [Custom activity transitions](http://developer.android.com/training/material/animations.html#Transitions)
