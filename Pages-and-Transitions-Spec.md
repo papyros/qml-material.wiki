@@ -6,7 +6,7 @@
 
 * The app can define complex transitions from the tapped view to the new page ([Material Design example](http://www.google.com/design/spec/animation/meaningful-transitions.html#meaningful-transitions-visual-continuity))
 
-* Different toolbar layouts
+* Different toolbar layouts (see the [Material Design spec](http://www.google.com/design/spec/layout/structure.html#structure-toolbars))
 
   * Standard app bar
 
