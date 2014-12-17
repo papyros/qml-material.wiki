@@ -15,3 +15,5 @@
 * Use transition classes to handle the transitions
 
 * Uses QtQuick states & transitions to handle the transitions
+
+  * A limitation of states & transitions is that we can't animate to or from anchors really easily. So the actual layout would need to use x, y, width, and height.
