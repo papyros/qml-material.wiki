@@ -1,0 +1,11 @@
+### Requirements
+
+* By default, simple slide transition to next page
+
+* When using the card page style, the card overlays the toolbar and the actions are displayed in the card
+
+* The app can define complex transitions from the tapped view to the new page ([Material Design example](http://www.google.com/design/spec/animation/meaningful-transitions.html#meaningful-transitions-visual-continuity))
+
+### Relevant Android docs
+
+* [Custom activity transitions](http://developer.android.com/training/material/animations.html#Transitions)
