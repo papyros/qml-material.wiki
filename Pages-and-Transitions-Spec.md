@@ -9,3 +9,9 @@
 ### Relevant Android docs
 
 * [Custom activity transitions](http://developer.android.com/training/material/animations.html#Transitions)
+
+### Ideas
+
+* Use transition classes to handle the transitions
+
+* Uses QtQuick states & transitions to handle the transitions
