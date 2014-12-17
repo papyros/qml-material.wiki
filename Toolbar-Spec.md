@@ -3,11 +3,17 @@
 See the [Material Design spec](http://www.google.com/design/spec/layout/structure.html#structure-toolbars)
 
  * Standard app bar
+
  * Expanded height
+
  * Card overlay
+
  * Floating toolbar
+
  * Split-column toolbars
+
  * Transparent toolbars
+
  * Custom content
 
 ### Possible API
