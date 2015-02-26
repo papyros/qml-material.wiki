@@ -4,5 +4,6 @@ To generate html documentation open 'documentation' folder and run `qdoc materia
 
 ### Writing documentation
 
-[QDoc command snippets ](http://doc-snapshot.qt-project.org/qdoc/qtwritingstyle-qml.html)
 [QDoc Manual](http://doc-snapshot.qt-project.org/qdoc/qdoc-index.html)
+
+[QDoc command snippets ](http://doc-snapshot.qt-project.org/qdoc/qtwritingstyle-qml.html)
