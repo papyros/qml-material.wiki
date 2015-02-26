@@ -1,6 +1,6 @@
 ### Generating HTML docs
 
-To generate html documentation open 'docs' folder and run `qdoc material.qdocconf` this will create a folder named html, here you will fill all the docs to this library just open `material-qmlmodule.html` with your browser.
+To generate html documentation open 'documentation' folder and run `qdoc material.qdocconf` this will create a folder named html, here you will fill all the docs to this library just open `material-qmlmodule.html` with your browser.
 
 ### Writing documentation
 
